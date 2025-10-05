@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexis - Software Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <div class="mark">N</div>
+      <span>Nexis</span>
+    </div>
+    <nav id="nav-menu">
+      <a href="#about">About</a>
+      <a href="#services">Service</a>
+      <a href="#projects">Projects</a>
+      <a href="#reviews">Reviews</a>
+      <button class="btn-header" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+        Get Started
+      </button>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="text">
+      <h1>Building World-Class Software Solutions.</h1>
+      <p>
+        Our expert team combines cutting-edge technology with innovative
+        solutions to help you streamline operations, enhance customer engagement, and drive sustainable growth.
+      </p>
+      <div class="buttons">
+        <a href="#contact" class="btn-primary">Get Started</a>
+        <a href="#projects" class="btn-outline">See Our Work</a>
+      </div>
+    </div>
+    <div class="image">
+      <img src="1462200089.jpg" alt="Profile" />
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat"><h3>1+</h3><p>Company</p></div>
+    <div class="stat"><h3>3+</h3><p>Years Exp.</p></div>
+    <div class="stat"><h3>50+</h3><p>Hours of Digital</p></div>
+    <div class="stat"><h3>0+</h3><p>Tracked Revenue</p></div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <h2>Our Comprehensive Software Plans</h2>
+    <div class="service-grid">
+      <div class="service">
+        <h3>Custom Software Development</h3>
+        <p>Tailored software designed for your business growth.</p>
+      </div>
+      <div class="service">
+        <h3>Web Development Service</h3>
+        <p>Responsive and modern web solutions.</p>
+      </div>
+      <div class="service">
+        <h3>Mobile App Solutions</h3>
+        <p>Engaging mobile apps for iOS and Android.</p>
+      </div>
+      <div class="service">
+        <h3>Cloud Solutions</h3>
+        <p>Secure and scalable cloud integration.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+<section class="works" id="projects">
+  <h2>Our Works</h2>
+  <div class="work-grid">
+    <div class="work-item">
+      <img src="image.png" alt="Fitness App UI" />
+      <h4>Project 1</h4>
+    </div>
+  </div>
+</section>
+
+
+  <!-- REVIEWS -->
+  <section class="reviews" id="reviews">
+    <h2>Client Reviews</h2>
+    <div class="review-grid">
+      <div class="review">
+        <p>“Nexis transformed our digital presence completely.”</p>
+        <span>- Anonymous</span>
+      </div>
+      <div class="review">
+        <p>“Professional team, high-quality work, and timely delivery!”</p>
+        <span>- Anonymous</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Message" rows="5" required></textarea>
+      <button type="submit" class="btn-primary">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+  </footer>
+
+  <script>
+    // Toggle menu for mobile
+    const toggle = document.getElementById('menu-toggle');
+    const nav = document.getElementById('nav-menu');
+    toggle.addEventListener('click', () => nav.classList.toggle('show'));
+  </script>
+</body>
+</html>
